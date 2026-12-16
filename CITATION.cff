@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this artifact or methodology, please cite it as below."
+title: "prereg-sha256-bench: Cryptographic Pre-Registration (SHA-256 + Virgin Seeds) in Software Benchmarks (ZND-32)"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/merun-labs/prereg-sha256-bench"
+authors:
+  - family-names: "Morbeck"
+    given-names: "R."
+    affiliation: "Merun Labs, Brasília, DF, Brazil"
+    orcid: "https://orcid.org/0009-0009-8291-4263"
+keywords:
+  - cryptographic pre-registration
+  - SHA-256 commitment
+  - virgin seed
+  - multiple-testing inflation
+  - p-hacking
+  - software benchmarking
+  - reproducibility

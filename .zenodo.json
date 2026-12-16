@@ -1,0 +1,24 @@
+{
+  "title": "prereg-sha256-bench: Cryptographic Pre-Registration (SHA-256 + Virgin Seeds) in Software Benchmarks (ZND-32)",
+  "description": "Zero-dependency Python artifact accompanying ZND-32 ('Cryptographic Pre-Registration (SHA-256 + Virgin Seeds) in Blind Software Benchmarks'). Quantifies multiple-testing false-positive inflation via 100,000-trial Monte Carlo null simulations (4.97% at k=1 to 92.14% at k=50, 18.43x inflation) and implements canonical JSON SHA-256 manifest freezing plus commit-reveal virgin-seed derivation, rejecting post-hoc gate relaxation and binary swaps while locking empirical FPR to 5.08%.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Morbeck, R.",
+      "affiliation": "Merun Labs, Brasília, DF, Brazil",
+      "orcid": "0009-0009-8291-4263"
+    }
+  ],
+  "keywords": [
+    "cryptographic pre-registration",
+    "SHA-256 commitment",
+    "virgin seed",
+    "multiple-testing inflation",
+    "p-hacking",
+    "software benchmarking",
+    "reproducibility"
+  ],
+  "language": "eng"
+}
