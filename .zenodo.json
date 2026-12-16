@@ -20,5 +20,6 @@
     "software benchmarking",
     "reproducibility"
   ],
-  "language": "eng"
+  "language": "eng",
+  "version": "1.0.0"
 }
