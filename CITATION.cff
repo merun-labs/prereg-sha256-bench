@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this artifact or methodology, please cite it as below."
 title: "prereg-sha256-bench: Cryptographic Pre-Registration (SHA-256 + Virgin Seeds) in Software Benchmarks (ZND-32)"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/merun-labs/prereg-sha256-bench"
