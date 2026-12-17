@@ -51,5 +51,5 @@ run_tests.bat
 
 Code is released under the **MIT License** (`LICENSE`). Accompanying bilingual preprints (`EN` and `PT-BR`) in `paper/` and on Zenodo are licensed under **CC BY 4.0**.
 
-## v1.2.0 Dual-Silicon Update (ACM/IEEE/USENIX Standard)
-- **Dual-Silicon v1.1 Replication:** Bit-identical commitment (`bd8f8c20...`), virgin seed (`5436321634671666935`), Monte Carlo table (`4.97% -> 92.14%`), and locked `5.08%` FPR verified on bare-metal Linux (Intel Core Ultra 9 275HX / Ubuntu 26.04.1 / Python 3.14.4, `1.46 s`).
+## v1.2.0 Dual-Silicon Update (ACM/USENIX AE Guidelines)
+- **Dual-Silicon Verification:** Bit-identical commitment (`bd8f8c20...`), unified `SHA256(C_hex ":" beacon)` little-endian virgin seed (`5436321634671666935`, matching `MerunBench v1.2`), Monte Carlo table (`4.97% -> 92.14%`), and locked `5.08%` FPR verified on bare-metal Linux (Intel Core Ultra 9 275HX / Ubuntu 26.04.1 / Python 3.14.4, `1.46 s`).
